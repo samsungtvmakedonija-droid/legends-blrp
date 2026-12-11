@@ -1,0 +1,62 @@
+{
+ "jobs": [
+  {
+   "id": "ribar",
+   "label": "Ribar",
+   "icon": "fish",
+   "soon": false,
+   "location": "Del Perro Pier",
+   "desc": "Lovi ribu na moru i prodaj ulov na pijaci."
+  },
+  {
+   "id": "rudar",
+   "label": "Rudar",
+   "icon": "pick",
+   "soon": true
+  },
+  {
+   "id": "pilicar",
+   "label": "Pilicar",
+   "icon": "egg",
+   "soon": false,
+   "location": "Farma Grapeseed",
+   "desc": "Hvataj kokoške, kolji, preradi, zapakuj i prodaj pakete piletine."
+  },
+  {
+   "id": "kamiondzija",
+   "label": "Kamiondžija",
+   "icon": "truck",
+   "soon": false,
+   "location": "Los Santos Freight (luka)",
+   "desc": "Preuzmi službeni kamion, utovari teret u skladištu i dostavi ga po cijeloj mapi. Rangovi, XP i bonusi."
+  },
+  {
+   "id": "jabucar",
+   "label": "Jabučar",
+   "icon": "apple",
+   "soon": true
+  },
+  {
+   "id": "lovac",
+   "label": "Lovac",
+   "icon": "target",
+   "soon": true
+  }
+ ],
+ "live": false,
+ "payLevels": [
+  {
+   "label": "Niska",
+   "amount": 2500
+  },
+  {
+   "label": "Srednja",
+   "amount": 5000
+  },
+  {
+   "label": "Visoka",
+   "amount": 10000
+  }
+ ],
+ "esx": []
+}

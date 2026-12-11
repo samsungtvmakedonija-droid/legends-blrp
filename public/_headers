@@ -1,0 +1,13 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(self), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client 'sha256-BkKP2XO6WOEc3kXOiLr2ZoY83hamalKjPY9xBcbXVuw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; frame-src https://www.youtube-nocookie.com https://accounts.google.com/gsi/; connect-src 'self' https://accounts.google.com/gsi/; base-uri 'self'; form-action 'self'; object-src 'none'
+
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fallback/*
+  Cache-Control: public, max-age=0, must-revalidate

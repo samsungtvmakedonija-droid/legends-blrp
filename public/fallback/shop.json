@@ -1,0 +1,109 @@
+{
+ "shop": [
+  {
+   "key": "vip",
+   "title": "VIP paketi",
+   "tag": "Mjesečno",
+   "items": [
+    {
+     "id": null,
+     "name": "Bronze VIP",
+     "price": "5 € / mj",
+     "desc": "Prioritet u redu, 1 posebna boja chata, +10% XP"
+    },
+    {
+     "id": null,
+     "name": "Silver VIP",
+     "price": "10 € / mj",
+     "desc": "Sve iz Bronze, 2 slota za likove, +20% XP, 25.000 $ bonus"
+    },
+    {
+     "id": null,
+     "name": "Gold VIP",
+     "price": "20 € / mj",
+     "desc": "Sve iz Silver, VIP auto na izbor, +35% XP, 75.000 $ bonus"
+    },
+    {
+     "id": null,
+     "name": "Diamond VIP",
+     "price": "35 € / mj",
+     "desc": "Sve iz Gold, 5 slotova likova, +50% XP, 200.000 $ bonus, custom tablice"
+    }
+   ]
+  },
+  {
+   "key": "auta",
+   "title": "Auta",
+   "tag": "Jednokratno",
+   "items": [
+    {
+     "id": null,
+     "name": "Sportski paket",
+     "price": "8 €",
+     "desc": "Jedan sportski auto na izbor, sa tablicama po želji"
+    },
+    {
+     "id": null,
+     "name": "Muscle paket",
+     "price": "10 €",
+     "desc": "Jedan muscle auto, tuning radionica besplatno"
+    },
+    {
+     "id": null,
+     "name": "Terenac paket",
+     "price": "12 €",
+     "desc": "Jedan terenac sa blindiranim felgama"
+    },
+    {
+     "id": null,
+     "name": "Super paket",
+     "price": "25 €",
+     "desc": "Jedan super auto iz ekskluzivne liste"
+    },
+    {
+     "id": null,
+     "name": "Balkan paket",
+     "price": "18 €",
+     "desc": "Tri auta iz regionalnog izbora, uključeni custom lakovi"
+    }
+   ]
+  },
+  {
+   "key": "biz",
+   "title": "Biznisi",
+   "tag": "In-game biznis",
+   "items": [
+    {
+     "id": null,
+     "name": "Gradska pekara",
+     "price": "150.000 $",
+     "desc": "Mali biznis, stalan prihod, idealan za početak"
+    },
+    {
+     "id": null,
+     "name": "Autoperionica",
+     "price": "220.000 $",
+     "desc": "Prihod od igrača koji dolaze sa vozilima"
+    },
+    {
+     "id": null,
+     "name": "Benzinska pumpa",
+     "price": "400.000 $",
+     "desc": "Gorivo i trgovina, visoka zarada"
+    },
+    {
+     "id": null,
+     "name": "Noćni klub",
+     "price": "750.000 $",
+     "desc": "Eventi, DJ i VIP prostorija"
+    },
+    {
+     "id": null,
+     "name": "Auto salon",
+     "price": "1.200.000 $",
+     "desc": "Prodaja vozila igračima, najveći biznis"
+    }
+   ]
+  }
+ ]
+}

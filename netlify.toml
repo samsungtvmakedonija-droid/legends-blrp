@@ -1,0 +1,8 @@
+# Balkan Legends Roleplay - Netlify
+[build]
+  publish = "public"
+  command = "echo 'Balkan Legends: build OK'"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

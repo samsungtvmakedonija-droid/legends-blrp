@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balkan Legends Roleplay</title>
+<meta name="description" content="Balkan Legends Roleplay – balkanski FiveM roleplay server. Novosti, videi, Battle Pass, poslovi, shop i staff na jednom mjestu.">
+<meta name="theme-color" content="#02050d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Balkan Legends Roleplay">
+<meta property="og:description" content="Balkanski FiveM roleplay server. Novosti, videi, Battle Pass, poslovi, shop i staff na jednom mjestu.">
+<meta property="og:image" content="/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,500;0,600;0,700;0,800;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<noscript><p style="padding:16px;text-align:center;background:#0b1a33;color:#fff">Za ovaj sajt uključi JavaScript.</p></noscript>
+<a class="skip" href="#glavno">Preskoči na sadržaj</a>
+<div class="progress" id="progress"></div>
+<div class="announce" id="announce" hidden><span id="announceTxt"></span></div>
+
+<header>
+ <div class="wrap nav">
+  <a class="lockup" href="#top" aria-label="Balkan Legends Roleplay – početak">
+    <img src="logo.png" alt="" width="44" height="46">
+    <span class="lk"><b>Balkan Legends</b><small>Roleplay</small></span>
+  </a>
+  <nav class="links" aria-label="Glavni meni">
+    <a href="#novosti" data-sec="novosti">Novosti</a><a href="#grad" data-sec="grad">Grad</a><a href="#videi" data-sec="videi">Videi</a><a href="#battlepass">Battle Pass</a><a href="#poslovi">Poslovi</a><a href="#prijave">Prijave</a><a href="#shop">Shop</a><a href="#staff">Staff</a>
+  </nav>
+  <button class="btn ghost" id="voiceBtn" type="button">🎙 Voice</button>
+  <button class="btn ghost" id="adminBtn" type="button" hidden>Admin panel</button>
+  <button class="btn" id="loginBtn" type="button">Prijava</button>
+  <button class="burger" id="burger" type="button" aria-label="Meni" aria-expanded="false" aria-controls="drawer"><span></span></button>
+ </div>
+ <div class="drawer" id="drawer">
+  <a href="#novosti" data-sec="novosti">Novosti</a><a href="#grad" data-sec="grad">Vijesti iz grada</a><a href="#videi" data-sec="videi">Videi</a><a href="#battlepass">Battle Pass</a><a href="#poslovi">Poslovi</a><a href="#prijave">Prijave</a><a href="#shop">Shop</a><a href="#staff">Staff</a>
+ </div>
+</header>
+
+<main id="glavno">
+<section class="hero" id="top">
+ <canvas id="fx" aria-hidden="true"></canvas><div class="sun" aria-hidden="true"></div><div class="floor" aria-hidden="true"></div>
+ <div class="wrap hero-in">
+  <div class="hero-txt">
+   <p class="kicker">FiveM · Balkan · Serious RP</p>
+   <h1 class="wm" aria-label="Balkan Legends Roleplay"><span class="w1">Balkan</span> <span class="w2">Legends</span><small>Roleplay</small></h1>
+   <p class="sub" id="tagline">Balkanski FiveM roleplay server. Napravi lika, uđi u grad i izgradi svoju legendu.</p>
+   <div class="cta">
+     <a class="btn main big" id="joinBtn" href="fivem://connect/cfx.re/join/leml4m7">Igraj odmah</a>
+     <button class="btn big" type="button" id="copyIp">Kopiraj IP</button>
+     <a class="btn big ghost" id="discordBtn" href="#" target="_blank" rel="noopener" hidden>Discord</a>
+   </div>
+   <div class="status">
+     <div><b id="stState">Provjera…</b><span>Status servera</span></div>
+     <div><b id="stPl">–</b><span>Igrača online</span></div>
+     <div><b id="stReg">–</b><span>Battle Pass</span></div>
+   </div>
+  </div>
+  <img class="hero-logo" src="logo.png" alt="Balkan Legends Roleplay logo" width="380" height="398">
+ </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><b>Balkan Legends Roleplay</b><span>◆</span>Serious RP<span>◆</span>Battle Pass<span>◆</span>Poslovi<span>◆</span>Shop<span>◆</span>Zajednica<span>◆</span><b>Balkan Legends Roleplay</b><span>◆</span>Serious RP<span>◆</span>Battle Pass<span>◆</span>Poslovi<span>◆</span>Shop<span>◆</span>Zajednica</div></div>
+
+<section id="novosti" hidden><div class="wrap">
+  <div class="eyebrow">Šta ima novo</div><h2>Novosti</h2>
+  <div class="news" id="newsGrid"></div>
+</div></section>
+
+<section id="grad" class="alt" hidden><div class="wrap">
+  <div class="eyebrow">Los Santos danas</div><h2>Vijesti iz grada</h2>
+  <div class="breaking" id="cityBreaking" hidden></div>
+  <div class="news" id="cityGrid"></div>
+</div></section>
+
+<section id="videi" hidden><div class="wrap">
+  <div class="eyebrow">Zajednica na YouTube-u</div><h2>Videi</h2>
+  <div id="videoFeat"></div><div class="vgrid" id="videoGrid"></div>
+  <p class="more"><a class="btn ghost" id="ytChannel" href="#" target="_blank" rel="noopener" hidden>Naš YouTube kanal</a> <button class="btn" type="button" data-suggest>Predloži svoj video</button></p>
+</div></section>
+
+<section id="o-nama"><div class="wrap">
+  <div class="eyebrow">O serveru</div><h2>Ozbiljan roleplay na našem jeziku</h2>
+  <p class="lead">Jasna pravila, aktivan staff i zajednica koja se poštuje.</p>
+  <div class="grid">
+    <div class="card feat"><span class="ico">★</span><h3>Pravi roleplay</h3><p>Jasna pravila i staff koji je aktivan, da svaka scena ima smisla.</p></div>
+    <div class="card feat"><span class="ico">⚒</span><h3>Poslovi i frakcije</h3><p>Ribar, pilićar, kamiondžija, policija, hitna, mehaničari, biznisi i bande. Biraš sam svoj put.</p></div>
+    <div class="card feat"><span class="ico">♛</span><h3>Battle Pass</h3><p>Svaki sat igre se računa. Kad skupiš dovoljno sati, nivo i nagrada stižu sami.</p></div>
+    <div class="card feat"><span class="ico">☻</span><h3>Zajednica</h3><p>Discord, eventi i live prenosi svaki dan.</p></div>
+  </div>
+</div></section>
+
+<section id="battlepass" class="alt"><div class="wrap">
+  <div class="eyebrow" id="bpSeason">Battle Pass</div><h2>Igraj i zarađuj nagrade</h2>
+  <p class="lead" id="bpLead">Učitavanje podataka…</p>
+  <div class="bp-top"><div class="bp-facts" id="bpFacts"></div><div class="me" id="bpMe"></div></div>
+  <div class="tabs" id="bpTabs" role="tablist" aria-label="Retkost nagrada"></div>
+  <div class="levels" id="bpLevels"></div>
+  <p class="more"><button class="btn" type="button" id="bpMore" hidden>Prikaži sve nivoe</button></p>
+</div></section>
+
+<section id="poslovi"><div class="wrap">
+  <div class="eyebrow">Zaradi u gradu</div><h2>Poslovi i plate</h2>
+  <p class="lead">Legalni poslovi na serveru. Poslove biraš u igri, a plata zavisi od posla i količine koju uradiš.</p>
+  <div class="lvlpay" id="jobLevels"></div>
+  <div class="grid" id="jobsGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  <details class="esx" id="esxBox" hidden><summary>Ostali poslovi na serveru (ESX plate po rangu)</summary><div class="esxgrid" id="esxGrid"></div></details>
+</div></section>
+
+<section id="prijave"><div class="wrap">
+  <div class="eyebrow">Postani dio tima</div><h2>Prijave</h2>
+  <p class="lead">Prijavi se za staff ili u neku od organizacija u gradu. Status prijave vidiš u svom profilu, a za razgovor te zovemo u voice direktno na sajtu.</p>
+  <div class="card staffapp" id="staffApply"></div>
+  <h3 class="subh">Organizacije</h3>
+  <div class="grid" id="orgGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</div></section>
+
+<section id="shop" class="alt"><div class="wrap">
+  <div class="eyebrow">Podrži server</div><h2>Donacije i shop</h2>
+  <p class="lead">Podrži server i dobij VIP, auta i biznise. Narudžba se šalje kao zahtjev, a staff provjerava uplatu i isporučuje paket.</p>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Kategorije shopa"></div>
+  <div class="grid" id="shopGrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</div></section>
+
+<section id="staff"><div class="wrap center">
+  <div class="eyebrow">Tim</div><h2>Staff tim</h2>
+  <p class="lead">Ljudi koji vode Balkan Legends.</p>
+  <div class="grid staff" id="staffGrid"></div>
+</div></section>
+
+<section id="zajednica" class="alt"><div class="wrap">
+  <div class="ttbox">
+    <div><div class="eyebrow">Budi dio priče</div><h3>Prati nas</h3><p>Klipovi sa servera, live streamovi i najave novosti.</p></div>
+    <div class="social">
+      <a class="btn main" id="ttBtn" href="#" target="_blank" rel="noopener" hidden>TikTok</a>
+      <a class="btn" id="dcBtn2" href="#" target="_blank" rel="noopener" hidden>Discord</a>
+      <a class="btn" id="ytBtn2" href="#" target="_blank" rel="noopener" hidden>YouTube</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <img src="logo.png" alt="" width="54" height="56">
+  <p><b>Balkan Legends Roleplay</b></p>
+  <p class="muted"><a id="ftJoin" href="fivem://connect/cfx.re/join/leml4m7">Igraj: cfx.re/join/leml4m7</a> · <a href="#shop">Shop</a> · <a href="#staff">Staff</a></p>
+  <p class="muted">© 2026 Balkan Legends Roleplay. Nije povezano sa Rockstar Games niti Cfx.re.</p>
+</div></footer>
+
+<button class="totop" id="totop" type="button" aria-label="Na vrh">↑</button>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box" id="box"></div></div>
+<div class="adminwrap" id="adminWrap" hidden><div id="adminRoot"></div></div>
+
+<script src="app.js"></script>
+<script src="admin.js"></script>
+<script src="voice.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
